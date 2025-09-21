@@ -1,11 +1,9 @@
 # Spanish Point Assessment
 
-## How to Run
-
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-username/spanish-point-assessment.git
-    cd spanish-point-assessment
+    git clone https://github.com/johnhanley56-web/spanish_point_technical_test.git
+    cd spanish_point_technical_test
     ```
 2. Install dependencies:
     ```bash
